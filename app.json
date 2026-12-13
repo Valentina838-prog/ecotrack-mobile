@@ -36,6 +36,12 @@
           "locationWhenInUsePermission": "EcoTrack usa tu ubicación GPS para georreferenciar cada reporte."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4ed547b4-043c-406a-ba0c-eb05a8be592e"
+      }
+    },
+    "owner": "valentinaobando838"
   }
 }
