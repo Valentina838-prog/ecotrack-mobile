@@ -43,6 +43,11 @@ eas build -p android --profile preview
 - `IncidentCard` con `React.memo` y `renderItem` con `useCallback`.
 - Si se niega un permiso, la app lo informa y ofrece abrir los ajustes del sistema.
 
+## Descarga del APK
+
+- [Descargar EcoTrack Mobile (.apk)](https://expo.dev/artifacts/eas/2vGxs4uT_cbhwkUh-MGG2mMYBZytc1sSCSBxlLcSMhA.apk)
+- [Ver el build en EAS](https://expo.dev/accounts/valentinaobando838/projects/ecotrack-mobile/builds/498070e9-5d13-4157-89f1-236d9eb442c8)
+
 ## Integrantes
 
 - Valentina Obando Zuluaga
