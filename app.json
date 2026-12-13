@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "EcoTrack Mobile",
+    "slug": "ecotrack-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.ecotrack.mobile",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "EcoTrack necesita acceso a tus fotos para adjuntar evidencias.",
+          "cameraPermission": "EcoTrack necesita acceso a la cámara para fotografiar incidentes.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "EcoTrack usa tu ubicación GPS para georreferenciar cada reporte."
+        }
+      ]
+    ]
+  }
+}
