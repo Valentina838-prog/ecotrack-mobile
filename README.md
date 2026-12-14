@@ -43,6 +43,16 @@ eas build -p android --profile preview
 - `IncidentCard` con `React.memo` y `renderItem` con `useCallback`.
 - Si se niega un permiso, la app lo informa y ofrece abrir los ajustes del sistema.
 
+## Capturas desde el APK instalado
+
+| Formulario | Foto desde la cámara | Ubicación GPS |
+| --- | --- | --- |
+| <img src="docs/capturas/01-formulario.jpg" width="240" alt="Formulario"> | <img src="docs/capturas/02-foto.jpg" width="240" alt="Foto desde la cámara"> | <img src="docs/capturas/03-ubicacion.jpg" width="240" alt="Ubicación GPS"> |
+
+| Reporte guardado | Confirmación al eliminar | Selección desde galería |
+| --- | --- | --- |
+| <img src="docs/capturas/04-lista.jpg" width="240" alt="Reporte guardado"> | <img src="docs/capturas/05-eliminar.jpg" width="240" alt="Confirmación al eliminar"> | <img src="docs/capturas/06-galeria.jpg" width="240" alt="Selección desde galería"> |
+
 ## Descarga del APK
 
 - [Descargar EcoTrack Mobile (.apk)](https://expo.dev/artifacts/eas/2vGxs4uT_cbhwkUh-MGG2mMYBZytc1sSCSBxlLcSMhA.apk)
