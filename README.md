@@ -53,6 +53,10 @@ eas build -p android --profile preview
 | --- | --- | --- |
 | <img src="docs/capturas/04-lista.jpg" width="240" alt="Reporte guardado"> | <img src="docs/capturas/05-eliminar.jpg" width="240" alt="Confirmación al eliminar"> | <img src="docs/capturas/06-galeria.jpg" width="240" alt="Selección desde galería"> |
 
+| Permiso de cámara rechazado |
+| --- |
+| <img src="docs/capturas/07-permiso.jpg" width="240" alt="Permiso de cámara rechazado"> |
+
 ## Descarga del APK
 
 - [Descargar EcoTrack Mobile (.apk)](https://expo.dev/artifacts/eas/2vGxs4uT_cbhwkUh-MGG2mMYBZytc1sSCSBxlLcSMhA.apk)
